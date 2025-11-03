@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:latest
+    container_name: sewaapp
+    restart: always
+    environment:
+      POSTGRES_DB: sewaappdb
+      POSTGRES_USER: sewaapp
+      POSTGRES_PASSWORD: sewaapp
+    ports:
+      - "5432:5432"

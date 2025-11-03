@@ -1,0 +1,725 @@
+{
+	"info": {
+		"_postman_id": "ec6a6fb5-66f4-4bb0-9b84-ec9b5899a0b4",
+		"name": "DotnetSewaApp",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "17177589"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Signup",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\" : \"Blimanik\",\r\n    \"email\" : \"blimanik@gmail.com\",\r\n    \"password\" : \"M@nik260994\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/auth/signup",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Signup",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Blimanik\",\r\n    \"email\" : \"blimanik@gmail.com\",\r\n    \"password\" : \"M@nik260994\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:5141/api/auth/signup",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"auth",
+										"signup"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Length",
+									"value": "0"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:36:28 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Location",
+									"value": "http://localhost:5141/api/Auth/signup"
+								}
+							],
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\" : \"manik.yasa@gmail.com\",\r\n    \"password\" : \"M@nik260994\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Login",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\" : \"manik.yasa@gmail.com\",\r\n    \"password\" : \"M@nik260994\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:5141/api/auth/login",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:22:39 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU\",\n    \"refreshToken\": \"qfLygOMUnNUdR3xm7Y2M3GxCSIcg9QcslwQUSxGlPA8=\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Refresh Token",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU\",\r\n    \"refreshToken\": \"qfLygOMUnNUdR3xm7Y2M3GxCSIcg9QcslwQUSxGlPA8=\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/auth/token/refresh",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"auth",
+								"token",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Revoke Token",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODQyMTksImV4cCI6MTc2MjE4NTExOSwiaWF0IjoxNzYyMTg0MjE5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjpbImh0dHBzOi8vbG9jYWxob3N0OjcwMTQiLCJodHRwczovL2xvY2FsaG9zdDo3MDE0Il19.XsJMh_QNPhYHCiDpo5w_ik1Z8ItbRq-CAbTAaky4xcU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiNTJiMDFiYTUtYWZmZC00ODkzLThjOGYtODdhNWZjZGE2Y2M2Iiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxMjc5NDksImV4cCI6MTc2MjEyODg0OSwiaWF0IjoxNzYyMTI3OTQ5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.-EevsXgrHQRaVNJ9bWsvG-8OMgVDC7FjjTm4BDu4nrs\",\r\n    \"refreshToken\": \"c6eh2SGaVgrqpGvOC+tGvpg7lAqxA/PYvXjZBO/O9Pk=\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/auth/token/revoke",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"auth",
+								"token",
+								"revoke"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "People",
+			"item": [
+				{
+					"name": "people get",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiNTJiMDFiYTUtYWZmZC00ODkzLThjOGYtODdhNWZjZGE2Y2M2Iiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxMjc5NDksImV4cCI6MTc2MjEyODg0OSwiaWF0IjoxNzYyMTI3OTQ5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.-EevsXgrHQRaVNJ9bWsvG-8OMgVDC7FjjTm4BDu4nrs\",\r\n    \"refreshToken\": \"c6eh2SGaVgrqpGvOC+tGvpg7lAqxA/PYvXjZBO/O9Pk=\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/people",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"people"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "people post",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiNTJiMDFiYTUtYWZmZC00ODkzLThjOGYtODdhNWZjZGE2Y2M2Iiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxMjc5NDksImV4cCI6MTc2MjEyODg0OSwiaWF0IjoxNzYyMTI3OTQ5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.-EevsXgrHQRaVNJ9bWsvG-8OMgVDC7FjjTm4BDu4nrs\",\r\n    \"refreshToken\": \"c6eh2SGaVgrqpGvOC+tGvpg7lAqxA/PYvXjZBO/O9Pk=\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/people",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"people"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Sewa",
+			"item": [
+				{
+					"name": "Get all sewa",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5141/api/sewa",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"sewa"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Get all sewa",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:5141/api/sewa",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"sewa"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:31:45 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"namaPenyewa\": \"Made Manik\",\n        \"barang\": \"PS5\",\n        \"tanggalSewa\": \"2025-11-03T00:00:00Z\",\n        \"durasiHari\": 1\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "Create sewa",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"NamaPenyewa\" : \"Made Manik\",\r\n    \"Barang\" : \"PS5\",\r\n    \"TanggalSewa\" : \"2025-11-03\",\r\n    \"DurasiHari\" : 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/sewa",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"sewa"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Create sewa",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"NamaPenyewa\" : \"Made Manik\",\r\n    \"Barang\" : \"PS5\",\r\n    \"TanggalSewa\" : \"2025-11-03\",\r\n    \"DurasiHari\" : 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:5141/api/sewa",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"sewa"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:31:10 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Location",
+									"value": "http://localhost:5141/api/Sewa/1"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"namaPenyewa\": \"Made Manik\",\n    \"barang\": \"PS5\",\n    \"tanggalSewa\": \"2025-11-03T00:00:00Z\",\n    \"durasiHari\": 1\n}"
+						}
+					]
+				},
+				{
+					"name": "Update sewa",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"NamaPenyewa\" : \"Made Manik Datu Yasa\",\r\n    \"Barang\" : \"PS4\",\r\n    \"TanggalSewa\" : \"2025-11-03\",\r\n    \"DurasiHari\" : 2\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5141/api/sewa/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"sewa",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Update sewa",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"NamaPenyewa\" : \"Made Manik Datu Yasa\",\r\n    \"Barang\" : \"PS4\",\r\n    \"TanggalSewa\" : \"2025-11-03\",\r\n    \"DurasiHari\" : 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:5141/api/sewa/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"sewa",
+										"1"
+									]
+								}
+							},
+							"status": "No Content",
+							"code": 204,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:33:57 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								}
+							],
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "Get sewa by Id",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5141/api/sewa/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"sewa",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Get sewa by id",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:5141/api/sewa/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"sewa",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:32:04 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"namaPenyewa\": \"Made Manik\",\n    \"barang\": \"PS5\",\n    \"tanggalSewa\": \"2025-11-03T00:00:00Z\",\n    \"durasiHari\": 1\n}"
+						}
+					]
+				},
+				{
+					"name": "Delete sewa by Id",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im1hbmlrLnlhc2FAZ21haWwuY29tIiwianRpIjoiYzY3ZWQ0ODEtMDdlMS00ZDk1LWI0NzMtYTQ0ZWZhYzM0MjllIiwicm9sZSI6IlVzZXIiLCJuYmYiOjE3NjIxODMzNTksImV4cCI6MTc2MjE4NDI1OSwiaWF0IjoxNzYyMTgzMzU5LCJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo3MDE0IiwiYXVkIjoiaHR0cHM6Ly9sb2NhbGhvc3Q6NzAxNCJ9.VaGYkON_xrS2TNYhL8SABvCdiDHjGQeAYiHzJ7M7IxU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5141/api/sewa/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5141",
+							"path": [
+								"api",
+								"sewa",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Delete sewa by Id",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:5141/api/sewa/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "5141",
+									"path": [
+										"api",
+										"sewa",
+										"1"
+									]
+								}
+							},
+							"status": "No Content",
+							"code": 204,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Mon, 03 Nov 2025 15:35:04 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								}
+							],
+							"cookie": [],
+							"body": null
+						}
+					]
+				}
+			]
+		}
+	]
+}
